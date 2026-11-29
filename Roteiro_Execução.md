@@ -48,33 +48,59 @@ Preencha `GROQ_API_KEY` em `.env` antes de iniciar o agente.
 
 Use dois terminais. No primeiro, inicie o SaaS a partir da raiz.
 
-PowerShell:
-
-```powershell
+# Acessa a pasta da API SaaS.
 cd .\api-saas
+
+# Sincroniza as dependências e cria/atualiza o ambiente virtual.
 uv sync
+
+# Constrói as imagens e inicia os containers em segundo plano.
 docker compose up -d --build
-dokcer compose up -
+
+# Acompanha os logs dos containers em tempo real.
+docker compose up
+
+# Lista os containers em execução.
 docker ps
+
+# Verifica se a API SaaS está funcionando.
 Invoke-RestMethod -Uri http://localhost:8002/health
-```
 
 Linux Bash:
 
-```bash
+# Acessa a pasta da API SaaS.
 cd api-saas
+
+# Sincroniza as dependências e cria/atualiza o ambiente virtual.
+uv sync
+
+# Constrói as imagens e inicia os containers em segundo plano.
 docker compose up -d --build
-dokcer compose up -
+
+# Acompanha os logs dos containers em tempo real.
+docker compose up
+
+# Lista os containers em execução (executar em outro terminal).
 docker ps
+
+# Verifica se a API SaaS está funcionando (executar em outro terminal).
 curl --fail http://localhost:8002/health
-```
 
 No segundo terminal, também a partir da raiz, inicie o agente:
 
-```bash
-cd saas-agent
+```Powershell
+# Acessa a pasta do agente SaaS.
+cd .\saas-agent
+
+# Inicia o servidor FastAPI utilizando o ambiente gerenciado pelo uv.
 uv run uvicorn api.server:app --host 127.0.0.1 --port 8001
-```
+
+```bash
+# Acessa a pasta do agente SaaS.
+cd saas-agent
+
+# Inicia o servidor FastAPI utilizando o ambiente gerenciado pelo uv.
+uv run uvicorn api.server:app --host 127.0.0.1 --port 8001
 
 Swagger SaaS: `http://localhost:8002/docs`. Swagger do agente: `http://127.0.0.1:8001/docs`. A rota para os cenários é `POST /consultar`.
 
