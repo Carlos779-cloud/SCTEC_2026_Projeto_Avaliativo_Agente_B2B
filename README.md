@@ -38,7 +38,7 @@ Em Ubuntu/Debian, instale Git, curl e Docker Engine/Compose conforme a documenta
 Substitua o marcador pelo link Git informado no início deste documento:
 
 ```powershell
-git clone <LINK_DO_GIT_CLONE>
+git clone <https://github.com/Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git>
 cd SCTEC_2026_Projeto_Avaliativo_Agente_B2B
 ```
 
