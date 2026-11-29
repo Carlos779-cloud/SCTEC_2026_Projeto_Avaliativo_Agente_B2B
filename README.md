@@ -1,7 +1,7 @@
 # SCTEC_2026_Projeto_Avaliativo_Agente_B2B
 
 **Link para clonar o repositório:** `git@github.com:Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git`  
-**Link do vídeo de demonstração:** `[INSERIR LINK DO VÍDEO]`
+**Link do vídeo de demonstração:** `[https://share.vidyard.com/watch/sp5drakpSEuVsUVrigNTaz]`
 
 ## Objetivo
 
