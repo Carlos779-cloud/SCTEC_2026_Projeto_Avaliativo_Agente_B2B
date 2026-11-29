@@ -1,6 +1,6 @@
 # SCTEC_2026_Projeto_Avaliativo_Agente_B2B
 
-**Link para clonar o repositório:** https://github.com/Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git  
+**Link para clonar o repositório:** git@github.com:Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git  
 **Link do vídeo de demonstração:** https://drive.google.com/file/d/1c9OOl2B6Kv3oMvDrHj-xkYh2XEPAQu43/view?usp=sharing
 
 ## Objetivo
@@ -38,7 +38,7 @@ Em Ubuntu/Debian, instale Git, curl e Docker Engine/Compose conforme a documenta
 Substitua o marcador pelo link Git informado no início deste documento:
 
 ```powershell
-git clone <https://github.com/Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git>
+git clone <git clone git@github.com:Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git>
 cd SCTEC_2026_Projeto_Avaliativo_Agente_B2B
 ```
 
