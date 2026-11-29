@@ -1,7 +1,7 @@
 # Agente de IA para Assinaturas e Créditos Extras B2B
 
 **Link para clonar o repositório:** `git@github.com:Carlos779-cloud/SCTEC_2026_Projeto_Avaliativo_Agente_B2B.git`  
-**Link do vídeo de demonstração:** `https://share.vidyard.com/watch/sp5drakpSEuVsUVrigNTaz`
+**Link do vídeo de demonstração:** `https://drive.google.com/file/d/1c9OOl2B6Kv3oMvDrHj-xkYh2XEPAQu43/view?usp=sharing`
 
 ## Objetivo
 
